@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAFETERIA DAW</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Cafe DAW</h1>
+        <nav class="menu">
+                <a href="#">Inicio</a>
+                <a href="#">Productos</a>
+                <a href="#">Contacto</a>
+        </nav>
+    </header>
+    <h1 class="titulo">Formulario de solicitud de pedido</h1>
+    <form action="raul.rodriguez@universidadeuropea.es" method="post" id="formulario">
+        <fieldset class="seccion">
+            <legend>Datos personales</legend>
+            <label class="campo">
+                Nombre <input type="text" class="entrada">
+            </label>
+            <label class="campo">
+                Email <input type="email" class="entrada">
+            </label>
+            <label class="campo">
+                Password <input type="password" class="entrada">
+            </label>
+        </fieldset>
+        <fieldset class="seccion">
+            <legend>Tipos de Cafe Disponibles</legend>
+            <label><input type="radio" name="cafe">Espresso</label>
+            <label><input type="radio" name="cafe">Latte</label>
+            <label><input type="radio" name="cafe">Capuccino</label>
+        </fieldset>
+        <fieldset class="seccion">
+            <legend>Bollería de la Abuela</legend>
+            <label><input type="checkbox">Tarta de Manzana</label>
+            <label><input type="checkbox">Sobaos de la Casa</label>
+            <label><input type="checkbox">Muffin de cheesecake</label>
+        </fieldset>
+        <fieldset class="seccion">
+            <legend>Comentarios a tener en cuenta</legend>
+            <textarea class="entrada" rows="4"></textarea>
+        </fieldset>
+        <div id="botones">
+            <button class="boton enviar" type="submit">Enviar</button>
+            <button class="boton borrar" type="reset">Borrar</button>
+        </div>
+    </form>
+    <footer class="footer">
+        @ 1º DAW Materia Lenguaje de Marcas y Sistemas de Gestion 2026
+    </footer>
+</body>
+</html>
